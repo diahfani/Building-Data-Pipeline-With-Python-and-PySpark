@@ -1,0 +1,15 @@
+{
+    "person_in_charge": "Diah",
+    "profiling_result": {
+        "table_name": "csv",
+        "n_rows": 200,
+        "n_cols": 5,
+        "column_information": {
+            "customer_id": "int64",
+            "gender": "object",
+            "age": "int64",
+            "annual_income": "int64",
+            "spending_score": "int64"
+        }
+    }
+}

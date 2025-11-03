@@ -1,0 +1,21 @@
+{
+    "assesor": "Andi",
+    "quality_result": {
+        "id_col": {
+            "percentage_completeness": 0.0,
+            "data_quality_result": "Good"
+        },
+        "city_col": {
+            "percentage_completeness": 0.0,
+            "data_quality_result": "Good"
+        },
+        "salary_col": {
+            "percentage_completeness": 28.7,
+            "data_quality_result": "Bad"
+        },
+        "date_col": {
+            "percentage_consistency": 80.0,
+            "data_quality_result": "Bad"
+        }
+    }
+}

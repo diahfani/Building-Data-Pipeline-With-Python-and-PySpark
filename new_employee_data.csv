@@ -1,0 +1,1001 @@
+id,city,salary,date,is_date_valid
+80,Chicago,,2020-01-01,True
+95,Chicago,32231.0,2020-01-02,True
+35,Houston,99763.0,2020-01-03,True
+60,Los Angeles,40511.0,2020-01-04,True
+70,San Antonio,30492.0,05-01-2020,False
+73,Phoenix,81388.0,06-01-2020,False
+17,Houston,92492.0,2020-01-07,True
+52,Houston,,2020-01-08,True
+93,Phoenix,98441.0,2020-01-09,True
+6,Chicago,76856.0,2020-01-10,True
+1,Philadelphia,36241.0,2020-01-11,True
+84,San Antonio,38473.0,2020-01-12,True
+24,Los Angeles,50149.0,13-01-2020,False
+31,Phoenix,46625.0,2020-01-14,True
+39,New York,60381.0,15-01-2020,False
+41,San Antonio,91585.0,2020-01-16,True
+99,New York,44420.0,2020-01-17,True
+82,Philadelphia,64099.0,2020-01-18,True
+16,Dallas,35080.0,2020-01-19,True
+75,Dallas,99378.0,20-01-2020,False
+19,Chicago,96425.0,2020-01-21,True
+28,Dallas,76270.0,2020-01-22,True
+52,Phoenix,39600.0,2020-01-23,True
+43,San Jose,83350.0,2020-01-24,True
+79,Chicago,50000.0,2020-01-25,True
+48,Philadelphia,95864.0,26-01-2020,False
+82,Dallas,53583.0,27-01-2020,False
+42,Dallas,50534.0,2020-01-28,True
+4,Phoenix,68349.0,2020-01-29,True
+26,San Antonio,,2020-01-30,True
+89,Los Angeles,61108.0,2020-01-31,True
+96,Phoenix,95097.0,01-02-2020,False
+88,Phoenix,73420.0,2020-02-02,True
+80,San Antonio,,2020-02-03,True
+22,Houston,59272.0,2020-02-04,True
+61,Chicago,,2020-02-05,True
+30,Philadelphia,,2020-02-06,True
+23,San Antonio,94113.0,2020-02-07,True
+25,Chicago,37662.0,2020-02-08,True
+68,Houston,,2020-02-09,True
+10,San Diego,63297.0,2020-02-10,True
+39,Dallas,,2020-02-11,True
+65,Los Angeles,55086.0,2020-02-12,True
+80,San Antonio,89500.0,2020-02-13,True
+15,Dallas,,2020-02-14,True
+70,Philadelphia,,2020-02-15,True
+82,Phoenix,91865.0,2020-02-16,True
+59,Chicago,93547.0,2020-02-17,True
+68,Los Angeles,69504.0,2020-02-18,True
+84,Phoenix,61281.0,2020-02-19,True
+83,Dallas,85135.0,2020-02-20,True
+50,San Diego,,2020-02-21,True
+2,Chicago,,2020-02-22,True
+8,Philadelphia,98379.0,2020-02-23,True
+9,Chicago,,2020-02-24,True
+32,Los Angeles,98389.0,2020-02-25,True
+15,Phoenix,92665.0,2020-02-26,True
+79,Chicago,80533.0,27-02-2020,False
+21,Los Angeles,60637.0,28-02-2020,False
+19,Houston,54683.0,29-02-2020,False
+36,San Diego,94142.0,01-03-2020,False
+45,New York,62240.0,2020-03-02,True
+32,Philadelphia,51942.0,2020-03-03,True
+66,San Antonio,78144.0,04-03-2020,False
+91,Houston,44164.0,05-03-2020,False
+25,Los Angeles,42299.0,2020-03-06,True
+39,Philadelphia,70837.0,2020-03-07,True
+42,Phoenix,,2020-03-08,True
+96,Philadelphia,,2020-03-09,True
+57,Dallas,53769.0,2020-03-10,True
+76,Los Angeles,,2020-03-11,True
+60,New York,89237.0,2020-03-12,True
+36,San Diego,68197.0,2020-03-13,True
+76,Phoenix,55541.0,14-03-2020,False
+48,Houston,,2020-03-15,True
+50,Chicago,70361.0,2020-03-16,True
+30,New York,60637.0,2020-03-17,True
+51,Houston,70129.0,2020-03-18,True
+11,Chicago,,2020-03-19,True
+43,Houston,66414.0,20-03-2020,False
+27,San Jose,,2020-03-21,True
+76,Los Angeles,82143.0,2020-03-22,True
+58,Chicago,,2020-03-23,True
+72,San Antonio,,2020-03-24,True
+97,San Jose,,2020-03-25,True
+92,San Antonio,68764.0,2020-03-26,True
+8,Philadelphia,30132.0,27-03-2020,False
+56,Los Angeles,66223.0,2020-03-28,True
+85,San Diego,89479.0,2020-03-29,True
+18,Philadelphia,85442.0,2020-03-30,True
+75,San Jose,39226.0,2020-03-31,True
+93,San Jose,76916.0,2020-04-01,True
+71,Chicago,66445.0,2020-04-02,True
+57,San Antonio,,2020-04-03,True
+29,San Diego,76856.0,2020-04-04,True
+17,Phoenix,61391.0,2020-04-05,True
+62,Los Angeles,,2020-04-06,True
+69,Houston,71500.0,2020-04-07,True
+70,San Jose,99936.0,2020-04-08,True
+89,Phoenix,,2020-04-09,True
+45,Chicago,47010.0,10-04-2020,False
+55,San Antonio,74923.0,2020-04-11,True
+33,New York,54207.0,2020-04-12,True
+77,Chicago,,2020-04-13,True
+56,Philadelphia,99248.0,2020-04-14,True
+66,Philadelphia,78121.0,2020-04-15,True
+13,Philadelphia,66095.0,2020-04-16,True
+26,Philadelphia,,17-04-2020,False
+65,Phoenix,66383.0,2020-04-18,True
+70,New York,67354.0,2020-04-19,True
+77,San Diego,,2020-04-20,True
+31,Phoenix,75409.0,2020-04-21,True
+41,Houston,43589.0,22-04-2020,False
+18,Chicago,58260.0,2020-04-23,True
+29,San Diego,,2020-04-24,True
+29,Chicago,,2020-04-25,True
+12,Los Angeles,71543.0,2020-04-26,True
+94,New York,,2020-04-27,True
+66,San Antonio,81809.0,2020-04-28,True
+1,Phoenix,57515.0,2020-04-29,True
+51,New York,84602.0,2020-04-30,True
+28,Dallas,97141.0,2020-05-01,True
+57,San Jose,,2020-05-02,True
+80,Los Angeles,87483.0,2020-05-03,True
+53,Chicago,80533.0,04-05-2020,False
+17,Los Angeles,88813.0,2020-05-05,True
+91,San Diego,95585.0,06-05-2020,False
+78,New York,88892.0,07-05-2020,False
+26,Los Angeles,,2020-05-08,True
+24,Dallas,61061.0,2020-05-09,True
+61,Phoenix,64804.0,2020-05-10,True
+72,Los Angeles,99887.0,2020-05-11,True
+20,Philadelphia,54027.0,2020-05-12,True
+66,Phoenix,59272.0,13-05-2020,False
+63,San Jose,,14-05-2020,False
+41,Dallas,,15-05-2020,False
+69,Dallas,51645.0,2020-05-16,True
+16,San Jose,,2020-05-17,True
+22,Chicago,,2020-05-18,True
+20,Houston,86189.0,2020-05-19,True
+29,Chicago,80889.0,2020-05-20,True
+98,Los Angeles,71116.0,21-05-2020,False
+11,San Antonio,48614.0,22-05-2020,False
+25,Dallas,,23-05-2020,False
+26,Dallas,66881.0,24-05-2020,False
+54,Philadelphia,46829.0,2020-05-25,True
+8,Dallas,49997.0,2020-05-26,True
+21,Los Angeles,36041.0,2020-05-27,True
+88,San Jose,46100.0,2020-05-28,True
+63,San Diego,,2020-05-29,True
+63,Phoenix,39600.0,2020-05-30,True
+79,San Antonio,79828.0,31-05-2020,False
+16,Phoenix,58156.0,2020-06-01,True
+5,Chicago,83874.0,2020-06-02,True
+95,New York,78794.0,2020-06-03,True
+97,San Diego,,2020-06-04,True
+86,Los Angeles,31953.0,2020-06-05,True
+2,New York,,2020-06-06,True
+51,Los Angeles,,07-06-2020,False
+24,Los Angeles,,2020-06-08,True
+65,Chicago,,09-06-2020,False
+15,Los Angeles,95392.0,2020-06-10,True
+92,Los Angeles,33202.0,2020-06-11,True
+78,Philadelphia,,2020-06-12,True
+38,Philadelphia,,2020-06-13,True
+53,Philadelphia,60637.0,2020-06-14,True
+99,San Diego,40404.0,2020-06-15,True
+77,Dallas,,2020-06-16,True
+3,San Jose,,2020-06-17,True
+98,San Antonio,89762.0,2020-06-18,True
+79,San Diego,97437.0,19-06-2020,False
+18,Dallas,87651.0,20-06-2020,False
+45,San Diego,37560.0,2020-06-21,True
+72,Philadelphia,31355.0,22-06-2020,False
+28,San Antonio,32507.0,2020-06-23,True
+24,Dallas,81847.0,2020-06-24,True
+66,New York,86330.0,2020-06-25,True
+72,San Jose,38552.0,2020-06-26,True
+58,Dallas,33195.0,27-06-2020,False
+76,Philadelphia,50149.0,2020-06-28,True
+58,San Jose,88554.0,29-06-2020,False
+11,Houston,66223.0,30-06-2020,False
+9,San Jose,41116.0,2020-07-01,True
+15,Dallas,49234.0,2020-07-02,True
+94,Los Angeles,40052.0,2020-07-03,True
+96,Chicago,97196.0,2020-07-04,True
+27,Phoenix,52248.0,2020-07-05,True
+52,Houston,54298.0,2020-07-06,True
+42,Phoenix,,2020-07-07,True
+81,San Antonio,,2020-07-08,True
+42,Philadelphia,97970.0,2020-07-09,True
+46,Phoenix,68360.0,2020-07-10,True
+96,Philadelphia,47211.0,2020-07-11,True
+27,New York,48251.0,2020-07-12,True
+70,Philadelphia,60072.0,2020-07-13,True
+78,Chicago,66445.0,2020-07-14,True
+10,Los Angeles,95713.0,2020-07-15,True
+22,Los Angeles,50178.0,2020-07-16,True
+3,Los Angeles,,2020-07-17,True
+33,San Diego,79301.0,18-07-2020,False
+69,Chicago,,2020-07-19,True
+41,San Jose,37795.0,2020-07-20,True
+7,New York,96958.0,21-07-2020,False
+66,Philadelphia,72005.0,2020-07-22,True
+54,Philadelphia,44366.0,2020-07-23,True
+53,Chicago,,2020-07-24,True
+63,Phoenix,30831.0,2020-07-25,True
+64,San Antonio,,26-07-2020,False
+77,San Jose,38552.0,2020-07-27,True
+59,San Antonio,60297.0,2020-07-28,True
+46,Houston,71116.0,2020-07-29,True
+87,Philadelphia,,2020-07-30,True
+77,Dallas,,2020-07-31,True
+17,Chicago,33111.0,01-08-2020,False
+68,San Jose,74503.0,02-08-2020,False
+87,Houston,86537.0,2020-08-03,True
+25,Houston,56211.0,2020-08-04,True
+6,San Jose,97326.0,2020-08-05,True
+85,Chicago,66520.0,2020-08-06,True
+11,New York,81717.0,2020-08-07,True
+61,Houston,,2020-08-08,True
+90,Houston,62619.0,2020-08-09,True
+27,Phoenix,89084.0,2020-08-10,True
+26,Philadelphia,,2020-08-11,True
+95,New York,,2020-08-12,True
+26,New York,52863.0,2020-08-13,True
+70,Phoenix,76206.0,14-08-2020,False
+28,Philadelphia,57858.0,2020-08-15,True
+65,Phoenix,,16-08-2020,False
+34,Chicago,,2020-08-17,True
+3,San Diego,61938.0,2020-08-18,True
+74,San Diego,31257.0,2020-08-19,True
+79,Philadelphia,,20-08-2020,False
+62,New York,,2020-08-21,True
+40,San Jose,75265.0,22-08-2020,False
+24,Houston,,2020-08-23,True
+53,Los Angeles,73170.0,2020-08-24,True
+70,New York,48133.0,2020-08-25,True
+35,San Jose,46654.0,2020-08-26,True
+96,Philadelphia,,2020-08-27,True
+3,Chicago,36207.0,2020-08-28,True
+79,San Jose,60044.0,2020-08-29,True
+28,Phoenix,,30-08-2020,False
+28,New York,62240.0,2020-08-31,True
+65,Houston,,2020-09-01,True
+86,New York,,2020-09-02,True
+18,Philadelphia,,2020-09-03,True
+73,Dallas,68858.0,04-09-2020,False
+9,San Jose,,2020-09-05,True
+46,Los Angeles,,2020-09-06,True
+14,San Antonio,44366.0,2020-09-07,True
+21,San Diego,,2020-09-08,True
+22,Phoenix,,2020-09-09,True
+88,Houston,92330.0,10-09-2020,False
+2,San Diego,36241.0,2020-09-11,True
+39,Houston,55609.0,2020-09-12,True
+57,Philadelphia,57321.0,2020-09-13,True
+76,San Jose,,14-09-2020,False
+25,Phoenix,,2020-09-15,True
+94,New York,60890.0,16-09-2020,False
+32,New York,71483.0,2020-09-17,True
+22,San Antonio,89908.0,18-09-2020,False
+93,Los Angeles,55011.0,2020-09-19,True
+77,San Diego,78036.0,20-09-2020,False
+93,Los Angeles,,2020-09-21,True
+66,Philadelphia,50369.0,2020-09-22,True
+96,San Jose,70097.0,2020-09-23,True
+55,San Antonio,91821.0,2020-09-24,True
+11,Houston,84296.0,2020-09-25,True
+93,Los Angeles,39156.0,2020-09-26,True
+49,Los Angeles,56746.0,2020-09-27,True
+22,San Antonio,,2020-09-28,True
+76,San Jose,,2020-09-29,True
+5,Dallas,59939.0,2020-09-30,True
+79,Phoenix,54967.0,2020-10-01,True
+54,Phoenix,,02-10-2020,False
+56,Houston,78036.0,2020-10-03,True
+43,Chicago,65996.0,2020-10-04,True
+96,Dallas,66892.0,2020-10-05,True
+44,Los Angeles,60044.0,2020-10-06,True
+73,San Antonio,,2020-10-07,True
+23,Houston,52614.0,2020-10-08,True
+40,San Diego,44595.0,09-10-2020,False
+41,San Jose,32507.0,2020-10-10,True
+35,Chicago,89237.0,2020-10-11,True
+36,Chicago,75139.0,2020-10-12,True
+53,Dallas,63435.0,2020-10-13,True
+96,Dallas,,14-10-2020,False
+60,Houston,53218.0,2020-10-15,True
+37,Philadelphia,86189.0,2020-10-16,True
+50,Houston,96916.0,2020-10-17,True
+19,Houston,64804.0,2020-10-18,True
+54,Los Angeles,89012.0,19-10-2020,False
+14,Dallas,,2020-10-20,True
+55,Philadelphia,,2020-10-21,True
+64,Houston,87176.0,2020-10-22,True
+58,Philadelphia,34426.0,23-10-2020,False
+48,San Antonio,,2020-10-24,True
+12,San Antonio,,2020-10-25,True
+86,Houston,70361.0,2020-10-26,True
+65,San Jose,77790.0,27-10-2020,False
+42,San Jose,45746.0,2020-10-28,True
+18,Houston,,2020-10-29,True
+18,Phoenix,78368.0,2020-10-30,True
+34,San Jose,52067.0,2020-10-31,True
+41,San Diego,,2020-11-01,True
+36,Houston,62791.0,2020-11-02,True
+35,San Diego,96851.0,2020-11-03,True
+92,Los Angeles,96277.0,2020-11-04,True
+33,Houston,,2020-11-05,True
+25,San Jose,33111.0,06-11-2020,False
+10,New York,32231.0,2020-11-07,True
+92,San Diego,42149.0,2020-11-08,True
+46,Dallas,57521.0,09-11-2020,False
+27,Chicago,,2020-11-10,True
+14,Chicago,30132.0,2020-11-11,True
+37,San Jose,96851.0,2020-11-12,True
+43,San Jose,75287.0,2020-11-13,True
+25,Chicago,31452.0,2020-11-14,True
+49,New York,98730.0,2020-11-15,True
+52,Philadelphia,,2020-11-16,True
+93,Chicago,83656.0,2020-11-17,True
+32,Dallas,,2020-11-18,True
+33,Phoenix,98441.0,2020-11-19,True
+45,San Jose,31953.0,2020-11-20,True
+91,New York,,2020-11-21,True
+9,San Jose,94816.0,2020-11-22,True
+18,Houston,,2020-11-23,True
+23,New York,,24-11-2020,False
+30,Philadelphia,66042.0,2020-11-25,True
+1,Houston,96425.0,26-11-2020,False
+7,Houston,43488.0,27-11-2020,False
+80,Los Angeles,97137.0,2020-11-28,True
+22,San Jose,78583.0,2020-11-29,True
+83,San Jose,39032.0,30-11-2020,False
+68,New York,,2020-12-01,True
+24,San Antonio,,2020-12-02,True
+59,Dallas,,2020-12-03,True
+12,Chicago,66316.0,2020-12-04,True
+55,Houston,51645.0,2020-12-05,True
+65,San Diego,87673.0,2020-12-06,True
+25,New York,99906.0,2020-12-07,True
+69,Phoenix,67038.0,2020-12-08,True
+42,San Jose,,2020-12-09,True
+35,Houston,84500.0,2020-12-10,True
+67,Los Angeles,76636.0,2020-12-11,True
+9,Houston,53010.0,2020-12-12,True
+36,San Jose,58310.0,2020-12-13,True
+5,Philadelphia,,2020-12-14,True
+68,Los Angeles,57345.0,2020-12-15,True
+37,Philadelphia,88262.0,2020-12-16,True
+67,San Jose,92394.0,17-12-2020,False
+13,Philadelphia,42458.0,18-12-2020,False
+64,San Jose,67900.0,2020-12-19,True
+90,Los Angeles,,2020-12-20,True
+25,Chicago,,21-12-2020,False
+34,San Diego,,2020-12-22,True
+48,Houston,79935.0,2020-12-23,True
+49,Philadelphia,,2020-12-24,True
+45,Los Angeles,62223.0,2020-12-25,True
+57,San Antonio,75476.0,26-12-2020,False
+10,San Diego,,2020-12-27,True
+48,San Diego,,2020-12-28,True
+5,San Antonio,98542.0,2020-12-29,True
+76,Dallas,43059.0,30-12-2020,False
+27,San Jose,54348.0,2020-12-31,True
+10,San Antonio,93547.0,2021-01-01,True
+90,New York,92796.0,2021-01-02,True
+74,Los Angeles,38887.0,2021-01-03,True
+29,San Jose,80851.0,04-01-2021,False
+90,New York,66881.0,05-01-2021,False
+69,Dallas,50863.0,2021-01-06,True
+31,San Diego,,2021-01-07,True
+48,Philadelphia,75964.0,2021-01-08,True
+34,Los Angeles,63000.0,09-01-2021,False
+94,Los Angeles,35928.0,10-01-2021,False
+94,Los Angeles,56746.0,2021-01-11,True
+85,Dallas,40682.0,2021-01-12,True
+54,Philadelphia,34885.0,13-01-2021,False
+81,San Antonio,80825.0,2021-01-14,True
+96,San Diego,30132.0,2021-01-15,True
+39,Phoenix,81698.0,2021-01-16,True
+66,Los Angeles,36849.0,2021-01-17,True
+66,Los Angeles,80658.0,2021-01-18,True
+31,San Diego,38873.0,2021-01-19,True
+42,Phoenix,,2021-01-20,True
+38,Philadelphia,,2021-01-21,True
+43,Dallas,81927.0,2021-01-22,True
+2,San Jose,72570.0,2021-01-23,True
+63,San Jose,96402.0,2021-01-24,True
+6,Phoenix,,2021-01-25,True
+15,San Diego,63152.0,2021-01-26,True
+10,San Diego,54661.0,2021-01-27,True
+86,Dallas,82359.0,2021-01-28,True
+68,Los Angeles,,29-01-2021,False
+31,Philadelphia,39360.0,2021-01-30,True
+24,San Antonio,,2021-01-31,True
+82,San Diego,85135.0,2021-02-01,True
+11,San Antonio,62155.0,2021-02-02,True
+48,San Jose,46625.0,2021-02-03,True
+56,Los Angeles,,2021-02-04,True
+49,Houston,93106.0,2021-02-05,True
+7,San Antonio,,2021-02-06,True
+71,Philadelphia,91767.0,07-02-2021,False
+22,San Jose,87117.0,2021-02-08,True
+36,San Antonio,,2021-02-09,True
+28,Houston,,2021-02-10,True
+17,San Jose,,2021-02-11,True
+39,Chicago,57156.0,2021-02-12,True
+37,Chicago,32399.0,2021-02-13,True
+8,San Jose,,2021-02-14,True
+15,New York,,2021-02-15,True
+38,Los Angeles,62240.0,2021-02-16,True
+69,Dallas,,2021-02-17,True
+32,San Antonio,87802.0,2021-02-18,True
+73,San Antonio,74754.0,2021-02-19,True
+36,Phoenix,59028.0,2021-02-20,True
+72,Philadelphia,73855.0,2021-02-21,True
+88,San Diego,51645.0,2021-02-22,True
+59,Chicago,43893.0,2021-02-23,True
+57,Chicago,95297.0,24-02-2021,False
+68,New York,88794.0,2021-02-25,True
+82,Phoenix,53010.0,2021-02-26,True
+54,Los Angeles,,2021-02-27,True
+28,San Jose,,28-02-2021,False
+37,Dallas,,01-03-2021,False
+82,Houston,76916.0,2021-03-02,True
+34,Dallas,,2021-03-03,True
+41,Phoenix,43737.0,2021-03-04,True
+41,Houston,88467.0,2021-03-05,True
+84,Houston,94113.0,2021-03-06,True
+32,New York,53218.0,2021-03-07,True
+87,New York,70097.0,2021-03-08,True
+4,Phoenix,89762.0,2021-03-09,True
+1,San Antonio,,2021-03-10,True
+33,New York,,2021-03-11,True
+6,Chicago,84931.0,2021-03-12,True
+8,Chicago,,2021-03-13,True
+70,San Diego,,14-03-2021,False
+16,San Diego,62539.0,2021-03-15,True
+89,Phoenix,,2021-03-16,True
+76,Chicago,31452.0,2021-03-17,True
+65,San Jose,50618.0,2021-03-18,True
+34,San Antonio,89103.0,2021-03-19,True
+35,New York,,2021-03-20,True
+33,Chicago,61391.0,2021-03-21,True
+63,San Antonio,75964.0,22-03-2021,False
+47,Dallas,,23-03-2021,False
+57,Philadelphia,85199.0,2021-03-24,True
+67,New York,65504.0,2021-03-25,True
+57,Los Angeles,30494.0,2021-03-26,True
+32,San Diego,51046.0,2021-03-27,True
+81,Phoenix,83459.0,2021-03-28,True
+71,Dallas,61281.0,2021-03-29,True
+11,New York,,2021-03-30,True
+23,San Antonio,,31-03-2021,False
+55,Los Angeles,95743.0,2021-04-01,True
+15,Houston,,2021-04-02,True
+36,New York,41993.0,2021-04-03,True
+53,San Antonio,65504.0,04-04-2021,False
+68,New York,,2021-04-05,True
+49,Phoenix,60156.0,2021-04-06,True
+52,Houston,43589.0,07-04-2021,False
+59,Philadelphia,37443.0,2021-04-08,True
+87,Phoenix,43230.0,09-04-2021,False
+46,San Antonio,,2021-04-10,True
+46,Dallas,60720.0,11-04-2021,False
+81,Los Angeles,,12-04-2021,False
+98,Philadelphia,86330.0,2021-04-13,True
+21,Philadelphia,,2021-04-14,True
+40,San Diego,36049.0,2021-04-15,True
+99,San Jose,79744.0,2021-04-16,True
+43,Phoenix,,2021-04-17,True
+62,Phoenix,35375.0,2021-04-18,True
+55,San Jose,49625.0,2021-04-19,True
+97,Houston,59232.0,2021-04-20,True
+98,Dallas,61061.0,21-04-2021,False
+49,Chicago,31141.0,2021-04-22,True
+50,San Diego,77256.0,23-04-2021,False
+96,Houston,,2021-04-24,True
+86,New York,81700.0,2021-04-25,True
+1,Phoenix,34731.0,2021-04-26,True
+23,San Antonio,99763.0,27-04-2021,False
+64,New York,,2021-04-28,True
+82,San Antonio,40169.0,29-04-2021,False
+65,Phoenix,74116.0,2021-04-30,True
+38,San Diego,,2021-05-01,True
+46,Los Angeles,84529.0,2021-05-02,True
+48,Los Angeles,62163.0,2021-05-03,True
+9,San Jose,36041.0,2021-05-04,True
+49,Chicago,54661.0,2021-05-05,True
+42,Los Angeles,93192.0,06-05-2021,False
+34,San Antonio,57321.0,2021-05-07,True
+86,New York,,2021-05-08,True
+97,New York,,09-05-2021,False
+81,Phoenix,,2021-05-10,True
+18,San Antonio,74923.0,2021-05-11,True
+27,New York,,2021-05-12,True
+6,New York,,13-05-2021,False
+44,Philadelphia,,14-05-2021,False
+23,Chicago,37714.0,2021-05-15,True
+69,Dallas,77062.0,2021-05-16,True
+57,Chicago,50444.0,17-05-2021,False
+74,Chicago,80218.0,18-05-2021,False
+86,Philadelphia,55902.0,2021-05-19,True
+44,New York,48152.0,2021-05-20,True
+22,Dallas,,2021-05-21,True
+64,San Antonio,78507.0,2021-05-22,True
+57,Los Angeles,,2021-05-23,True
+26,Philadelphia,,24-05-2021,False
+16,Chicago,49997.0,2021-05-25,True
+34,Houston,31355.0,2021-05-26,True
+89,Chicago,71605.0,27-05-2021,False
+70,Dallas,,2021-05-28,True
+63,San Diego,79798.0,29-05-2021,False
+71,Los Angeles,37830.0,2021-05-30,True
+56,New York,,2021-05-31,True
+14,Los Angeles,,2021-06-01,True
+92,Houston,36581.0,2021-06-02,True
+13,Chicago,,2021-06-03,True
+3,Los Angeles,,2021-06-04,True
+85,Dallas,66431.0,2021-06-05,True
+63,San Jose,45795.0,2021-06-06,True
+1,Los Angeles,44523.0,2021-06-07,True
+20,San Jose,62423.0,2021-06-08,True
+36,New York,,2021-06-09,True
+87,Los Angeles,,2021-06-10,True
+20,San Diego,88052.0,2021-06-11,True
+2,Dallas,92394.0,2021-06-12,True
+31,San Diego,,2021-06-13,True
+61,Dallas,62290.0,2021-06-14,True
+77,San Antonio,83817.0,2021-06-15,True
+64,Chicago,96425.0,16-06-2021,False
+26,San Jose,,17-06-2021,False
+50,New York,,2021-06-18,True
+18,Los Angeles,42299.0,19-06-2021,False
+81,Phoenix,,2021-06-20,True
+16,Houston,,2021-06-21,True
+26,Houston,39257.0,22-06-2021,False
+80,Philadelphia,87802.0,2021-06-23,True
+58,New York,66445.0,2021-06-24,True
+41,New York,76740.0,2021-06-25,True
+28,San Antonio,31141.0,2021-06-26,True
+11,Chicago,,2021-06-27,True
+9,Houston,96405.0,2021-06-28,True
+89,San Antonio,66357.0,2021-06-29,True
+21,San Jose,50000.0,2021-06-30,True
+80,Los Angeles,69504.0,01-07-2021,False
+95,Houston,95743.0,2021-07-02,True
+52,Phoenix,39790.0,2021-07-03,True
+90,San Jose,84265.0,2021-07-04,True
+57,Phoenix,40040.0,2021-07-05,True
+10,Philadelphia,74554.0,2021-07-06,True
+96,Philadelphia,77708.0,2021-07-07,True
+36,San Antonio,87483.0,08-07-2021,False
+74,San Diego,85277.0,2021-07-09,True
+10,Houston,37933.0,10-07-2021,False
+17,San Antonio,58717.0,2021-07-11,True
+14,San Jose,37412.0,2021-07-12,True
+98,Phoenix,48251.0,13-07-2021,False
+41,San Antonio,31257.0,2021-07-14,True
+98,Phoenix,53010.0,2021-07-15,True
+54,San Antonio,88794.0,2021-07-16,True
+46,San Jose,57882.0,2021-07-17,True
+20,Phoenix,43488.0,2021-07-18,True
+13,New York,,2021-07-19,True
+10,New York,77665.0,20-07-2021,False
+42,Houston,78662.0,2021-07-21,True
+17,San Antonio,,2021-07-22,True
+36,Phoenix,,2021-07-23,True
+70,Los Angeles,59344.0,2021-07-24,True
+34,San Diego,,2021-07-25,True
+36,Chicago,81663.0,2021-07-26,True
+70,Houston,58260.0,27-07-2021,False
+91,New York,86519.0,2021-07-28,True
+94,Philadelphia,,2021-07-29,True
+50,San Diego,36421.0,2021-07-30,True
+33,Phoenix,38579.0,2021-07-31,True
+47,Chicago,,2021-08-01,True
+77,Phoenix,48683.0,02-08-2021,False
+36,San Diego,43926.0,2021-08-03,True
+46,Los Angeles,,04-08-2021,False
+5,Houston,59035.0,2021-08-05,True
+6,New York,34155.0,2021-08-06,True
+42,Phoenix,68978.0,2021-08-07,True
+90,San Diego,67410.0,2021-08-08,True
+90,San Diego,,2021-08-09,True
+55,Chicago,38098.0,2021-08-10,True
+54,San Antonio,,2021-08-11,True
+4,Houston,,2021-08-12,True
+45,Philadelphia,70385.0,2021-08-13,True
+28,Dallas,,2021-08-14,True
+90,Chicago,54526.0,2021-08-15,True
+45,Houston,94816.0,16-08-2021,False
+50,New York,,2021-08-17,True
+42,Philadelphia,57224.0,2021-08-18,True
+83,New York,76486.0,2021-08-19,True
+75,Phoenix,,2021-08-20,True
+60,Houston,95713.0,21-08-2021,False
+91,Dallas,46828.0,2021-08-22,True
+85,San Jose,73857.0,23-08-2021,False
+97,San Diego,80658.0,2021-08-24,True
+13,New York,40729.0,2021-08-25,True
+82,Houston,76872.0,2021-08-26,True
+94,San Jose,90922.0,27-08-2021,False
+74,Los Angeles,43177.0,2021-08-28,True
+70,Philadelphia,61221.0,2021-08-29,True
+67,Los Angeles,31248.0,30-08-2021,False
+66,San Antonio,66892.0,2021-08-31,True
+57,Philadelphia,77014.0,2021-09-01,True
+20,Dallas,41175.0,02-09-2021,False
+21,Philadelphia,51942.0,2021-09-03,True
+38,San Diego,,04-09-2021,False
+12,Chicago,81847.0,2021-09-05,True
+19,Philadelphia,38098.0,2021-09-06,True
+35,Chicago,80218.0,2021-09-07,True
+55,San Jose,,2021-09-08,True
+26,San Diego,98384.0,09-09-2021,False
+83,New York,66357.0,10-09-2021,False
+44,San Antonio,78332.0,2021-09-11,True
+46,Los Angeles,46527.0,2021-09-12,True
+49,New York,70129.0,2021-09-13,True
+10,San Diego,,2021-09-14,True
+28,San Diego,,2021-09-15,True
+24,Phoenix,81704.0,2021-09-16,True
+2,New York,,2021-09-17,True
+55,Houston,58156.0,2021-09-18,True
+20,Philadelphia,91767.0,2021-09-19,True
+7,Chicago,94406.0,20-09-2021,False
+29,New York,99189.0,2021-09-21,True
+93,Houston,69593.0,22-09-2021,False
+94,San Diego,46812.0,23-09-2021,False
+96,San Jose,,2021-09-24,True
+81,San Diego,42458.0,2021-09-25,True
+50,Philadelphia,50699.0,26-09-2021,False
+44,Dallas,,2021-09-27,True
+32,San Diego,,2021-09-28,True
+66,Chicago,50589.0,2021-09-29,True
+25,San Jose,,2021-09-30,True
+35,Houston,48251.0,01-10-2021,False
+43,New York,83048.0,2021-10-02,True
+76,Los Angeles,83516.0,03-10-2021,False
+92,Chicago,60785.0,2021-10-04,True
+96,San Diego,86617.0,2021-10-05,True
+41,New York,,2021-10-06,True
+1,San Jose,57902.0,2021-10-07,True
+68,Chicago,,2021-10-08,True
+67,Houston,76172.0,2021-10-09,True
+67,San Jose,70385.0,2021-10-10,True
+46,Chicago,38473.0,2021-10-11,True
+82,Dallas,,2021-10-12,True
+13,New York,,2021-10-13,True
+88,Chicago,97752.0,14-10-2021,False
+7,Phoenix,,2021-10-15,True
+87,Phoenix,70567.0,2021-10-16,True
+61,New York,89599.0,17-10-2021,False
+52,Philadelphia,55609.0,2021-10-18,True
+57,New York,34885.0,19-10-2021,False
+79,Dallas,54348.0,20-10-2021,False
+46,Los Angeles,,2021-10-21,True
+65,Dallas,70595.0,22-10-2021,False
+21,New York,89479.0,23-10-2021,False
+37,Chicago,40747.0,2021-10-24,True
+97,Philadelphia,69713.0,2021-10-25,True
+19,Houston,44591.0,2021-10-26,True
+51,Dallas,83350.0,2021-10-27,True
+36,San Jose,35311.0,2021-10-28,True
+26,San Diego,36207.0,29-10-2021,False
+95,Dallas,50369.0,2021-10-30,True
+96,San Antonio,58613.0,2021-10-31,True
+60,Phoenix,89718.0,01-11-2021,False
+16,Phoenix,,2021-11-02,True
+89,San Diego,,2021-11-03,True
+23,San Diego,80958.0,2021-11-04,True
+67,Phoenix,62791.0,05-11-2021,False
+24,Houston,62034.0,2021-11-06,True
+34,San Jose,,2021-11-07,True
+73,San Jose,,2021-11-08,True
+48,Phoenix,,2021-11-09,True
+60,San Diego,96425.0,2021-11-10,True
+57,San Antonio,47215.0,11-11-2021,False
+80,Chicago,36242.0,2021-11-12,True
+20,San Diego,63593.0,2021-11-13,True
+79,Phoenix,44804.0,2021-11-14,True
+39,San Jose,54683.0,2021-11-15,True
+38,Los Angeles,90590.0,2021-11-16,True
+36,Chicago,,2021-11-17,True
+12,San Antonio,46413.0,2021-11-18,True
+29,Phoenix,76924.0,2021-11-19,True
+43,Chicago,,20-11-2021,False
+96,San Diego,39696.0,2021-11-21,True
+46,Houston,86987.0,2021-11-22,True
+82,New York,93564.0,2021-11-23,True
+42,San Diego,,2021-11-24,True
+79,Los Angeles,,25-11-2021,False
+41,Chicago,41116.0,2021-11-26,True
+36,Dallas,,2021-11-27,True
+63,Phoenix,,2021-11-28,True
+38,New York,,2021-11-29,True
+96,San Diego,,30-11-2021,False
+56,Dallas,,01-12-2021,False
+35,Phoenix,,2021-12-02,True
+32,Dallas,53688.0,03-12-2021,False
+84,Philadelphia,97196.0,2021-12-04,True
+20,San Jose,49549.0,05-12-2021,False
+58,Los Angeles,50108.0,2021-12-06,True
+24,Los Angeles,57834.0,2021-12-07,True
+77,San Diego,36242.0,2021-12-08,True
+81,Dallas,97832.0,2021-12-09,True
+98,San Jose,54490.0,2021-12-10,True
+56,Houston,84552.0,2021-12-11,True
+31,Dallas,76211.0,2021-12-12,True
+92,San Jose,,2021-12-13,True
+4,Phoenix,76504.0,2021-12-14,True
+87,Dallas,65996.0,2021-12-15,True
+2,San Diego,40559.0,16-12-2021,False
+15,San Antonio,,17-12-2021,False
+28,Phoenix,45207.0,18-12-2021,False
+1,Los Angeles,,19-12-2021,False
+10,San Jose,40245.0,2021-12-20,True
+36,Philadelphia,,2021-12-21,True
+79,Chicago,,2021-12-22,True
+33,Chicago,90377.0,2021-12-23,True
+59,Phoenix,54675.0,24-12-2021,False
+27,Phoenix,63112.0,2021-12-25,True
+13,Chicago,,2021-12-26,True
+53,Philadelphia,49045.0,2021-12-27,True
+58,Chicago,66431.0,28-12-2021,False
+46,Chicago,61221.0,2021-12-29,True
+79,Philadelphia,,2021-12-30,True
+20,Philadelphia,77790.0,31-12-2021,False
+94,Houston,,2022-01-01,True
+82,Philadelphia,84271.0,2022-01-02,True
+71,New York,65061.0,2022-01-03,True
+34,Houston,,2022-01-04,True
+78,San Jose,44804.0,2022-01-05,True
+87,San Antonio,,2022-01-06,True
+44,San Jose,77024.0,07-01-2022,False
+1,New York,69713.0,08-01-2022,False
+58,Chicago,61771.0,2022-01-09,True
+23,Philadelphia,91681.0,2022-01-10,True
+15,San Antonio,85199.0,2022-01-11,True
+70,Philadelphia,62268.0,12-01-2022,False
+11,San Diego,98859.0,2022-01-13,True
+68,San Diego,35764.0,14-01-2022,False
+5,San Diego,78794.0,2022-01-15,True
+53,Dallas,58260.0,2022-01-16,True
+61,Los Angeles,99189.0,2022-01-17,True
+53,New York,42540.0,2022-01-18,True
+64,Dallas,40187.0,2022-01-19,True
+95,Chicago,,2022-01-20,True
+6,San Diego,86306.0,2022-01-21,True
+12,Philadelphia,40352.0,2022-01-22,True
+61,Chicago,98046.0,2022-01-23,True
+14,Dallas,,2022-01-24,True
+13,San Jose,,2022-01-25,True
+8,San Antonio,,2022-01-26,True
+57,San Diego,,27-01-2022,False
+6,Philadelphia,,2022-01-28,True
+58,Los Angeles,39790.0,2022-01-29,True
+11,Philadelphia,46937.0,2022-01-30,True
+31,Phoenix,89012.0,2022-01-31,True
+4,Chicago,,2022-02-01,True
+99,Chicago,,2022-02-02,True
+62,Chicago,74554.0,2022-02-03,True
+2,San Antonio,45119.0,2022-02-04,True
+44,Los Angeles,69504.0,05-02-2022,False
+17,Houston,89037.0,2022-02-06,True
+40,San Jose,,2022-02-07,True
+18,San Antonio,98859.0,2022-02-08,True
+53,San Diego,79896.0,2022-02-09,True
+53,Dallas,36915.0,2022-02-10,True
+8,Houston,31020.0,11-02-2022,False
+19,Los Angeles,,2022-02-12,True
+22,Dallas,56211.0,2022-02-13,True
+23,Houston,86617.0,14-02-2022,False
+31,San Diego,43088.0,2022-02-15,True
+69,Philadelphia,,2022-02-16,True
+96,Phoenix,99936.0,2022-02-17,True
+4,San Antonio,68349.0,2022-02-18,True
+50,Phoenix,66598.0,2022-02-19,True
+10,Houston,81663.0,2022-02-20,True
+10,Philadelphia,39528.0,2022-02-21,True
+35,San Diego,,2022-02-22,True
+95,Chicago,,23-02-2022,False
+77,Dallas,35085.0,2022-02-24,True
+49,Philadelphia,46413.0,2022-02-25,True
+50,San Diego,,26-02-2022,False
+9,Houston,46625.0,2022-02-27,True
+25,San Jose,76748.0,28-02-2022,False
+37,New York,51517.0,2022-03-01,True
+10,Chicago,95713.0,2022-03-02,True
+7,Dallas,61599.0,2022-03-03,True
+9,Philadelphia,80056.0,2022-03-04,True
+82,Los Angeles,75265.0,05-03-2022,False
+74,San Antonio,78507.0,06-03-2022,False
+58,Dallas,,07-03-2022,False
+2,Los Angeles,66095.0,2022-03-08,True
+37,Houston,69283.0,09-03-2022,False
+1,San Diego,61391.0,10-03-2022,False
+59,New York,,11-03-2022,False
+42,Chicago,55012.0,2022-03-12,True
+79,New York,,2022-03-13,True
+55,Philadelphia,,2022-03-14,True
+92,Phoenix,43038.0,2022-03-15,True
+27,Philadelphia,50000.0,2022-03-16,True
+35,San Antonio,88240.0,17-03-2022,False
+70,San Diego,75107.0,2022-03-18,True
+8,New York,,2022-03-19,True
+83,San Diego,62779.0,2022-03-20,True
+16,San Diego,,2022-03-21,True
+30,Phoenix,47211.0,22-03-2022,False
+81,Dallas,,2022-03-23,True
+62,Dallas,56516.0,2022-03-24,True
+51,Phoenix,55823.0,2022-03-25,True
+4,Houston,,2022-03-26,True
+50,Houston,,2022-03-27,True
+70,Los Angeles,79828.0,2022-03-28,True
+91,San Jose,37336.0,29-03-2022,False
+35,San Antonio,78144.0,2022-03-30,True
+98,Chicago,,2022-03-31,True
+89,Phoenix,44366.0,2022-04-01,True
+54,San Antonio,83078.0,2022-04-02,True
+43,San Jose,80658.0,2022-04-03,True
+35,San Jose,75476.0,2022-04-04,True
+75,San Jose,43179.0,05-04-2022,False
+67,Chicago,,2022-04-06,True
+66,Philadelphia,30831.0,2022-04-07,True
+65,Dallas,97423.0,2022-04-08,True
+44,Dallas,42299.0,2022-04-09,True
+12,Philadelphia,82645.0,10-04-2022,False
+72,New York,58077.0,2022-04-11,True
+36,Phoenix,34731.0,12-04-2022,False
+18,Dallas,84641.0,13-04-2022,False
+73,Chicago,62050.0,2022-04-14,True
+38,San Jose,39696.0,15-04-2022,False
+33,Philadelphia,77790.0,2022-04-16,True
+66,New York,,17-04-2022,False
+5,San Jose,49967.0,2022-04-18,True
+82,Phoenix,,2022-04-19,True
+93,Houston,,2022-04-20,True
+60,San Diego,46586.0,2022-04-21,True
+96,Chicago,45727.0,2022-04-22,True
+82,Chicago,48663.0,23-04-2022,False
+37,New York,96471.0,2022-04-24,True
+65,New York,76618.0,2022-04-25,True
+84,Dallas,46952.0,2022-04-26,True
+26,San Antonio,83874.0,2022-04-27,True
+30,Chicago,88892.0,2022-04-28,True
+8,Philadelphia,65071.0,2022-04-29,True
+91,Los Angeles,93318.0,2022-04-30,True
+7,San Diego,36040.0,2022-05-01,True
+32,San Jose,80889.0,2022-05-02,True
+60,Phoenix,61132.0,2022-05-03,True
+68,New York,,2022-05-04,True
+5,Houston,68197.0,2022-05-05,True
+2,Philadelphia,72570.0,2022-05-06,True
+77,San Antonio,49234.0,2022-05-07,True
+9,Philadelphia,68197.0,2022-05-08,True
+64,Philadelphia,,2022-05-09,True
+34,Los Angeles,84073.0,2022-05-10,True
+34,New York,52225.0,2022-05-11,True
+30,San Diego,96402.0,2022-05-12,True
+30,Houston,76748.0,13-05-2022,False
+87,Houston,88921.0,2022-05-14,True
+64,Los Angeles,62268.0,2022-05-15,True
+26,Phoenix,,16-05-2022,False
+94,Dallas,,2022-05-17,True
+57,Philadelphia,74554.0,2022-05-18,True
+68,Dallas,,2022-05-19,True
+92,San Antonio,,2022-05-20,True
+41,San Diego,89899.0,2022-05-21,True
+14,Philadelphia,93192.0,2022-05-22,True
+91,New York,,23-05-2022,False
+45,Phoenix,66881.0,2022-05-24,True
+25,Houston,69174.0,2022-05-25,True
+99,Dallas,31020.0,2022-05-26,True
+49,Philadelphia,,2022-05-27,True
+26,San Antonio,77024.0,2022-05-28,True
+61,Philadelphia,46460.0,2022-05-29,True
+38,Philadelphia,38986.0,2022-05-30,True
+32,New York,34670.0,2022-05-31,True
+16,New York,61281.0,01-06-2022,False
+87,San Diego,,2022-06-02,True
+98,San Diego,31230.0,2022-06-03,True
+12,Dallas,62619.0,2022-06-04,True
+18,Chicago,88554.0,2022-06-05,True
+29,Los Angeles,,06-06-2022,False
+44,San Diego,,2022-06-07,True
+21,San Antonio,72840.0,2022-06-08,True
+37,New York,,2022-06-09,True
+9,New York,61383.0,2022-06-10,True
+48,San Antonio,94814.0,2022-06-11,True
+6,Philadelphia,,12-06-2022,False
+31,Philadelphia,,2022-06-13,True
+61,San Diego,,2022-06-14,True
+52,New York,55541.0,15-06-2022,False
+48,New York,45119.0,2022-06-16,True
+52,Philadelphia,,2022-06-17,True
+3,Philadelphia,,2022-06-18,True
+85,Los Angeles,50108.0,2022-06-19,True
+89,Philadelphia,76924.0,2022-06-20,True
+14,Los Angeles,63000.0,2022-06-21,True
+63,Philadelphia,57385.0,2022-06-22,True
+84,San Jose,66223.0,2022-06-23,True
+34,San Diego,86519.0,2022-06-24,True
+39,Phoenix,93192.0,2022-06-25,True
+93,San Diego,80707.0,2022-06-26,True
+81,Chicago,83048.0,2022-06-27,True
+20,New York,43088.0,2022-06-28,True
+37,Houston,76872.0,2022-06-29,True
+16,Dallas,53040.0,2022-06-30,True
+38,Chicago,,01-07-2022,False
+11,Chicago,,2022-07-02,True
+52,New York,75413.0,2022-07-03,True
+20,Houston,,2022-07-04,True
+54,New York,89318.0,2022-07-05,True
+42,San Diego,88554.0,2022-07-06,True
+10,Houston,40442.0,2022-07-07,True
+78,San Diego,77024.0,2022-07-08,True
+74,Los Angeles,36241.0,2022-07-09,True
+30,Philadelphia,,2022-07-10,True
+66,Philadelphia,,2022-07-11,True
+56,San Diego,,2022-07-12,True
+84,New York,58526.0,2022-07-13,True
+97,Houston,71116.0,2022-07-14,True
+35,Houston,57858.0,2022-07-15,True
+59,San Antonio,50511.0,16-07-2022,False
+31,New York,36855.0,2022-07-17,True
+54,Los Angeles,94659.0,2022-07-18,True
+37,San Diego,,2022-07-19,True
+27,San Antonio,62305.0,2022-07-20,True
+41,Dallas,39696.0,2022-07-21,True
+1,San Diego,78457.0,2022-07-22,True
+18,Chicago,67989.0,2022-07-23,True
+59,San Antonio,85346.0,2022-07-24,True
+96,Los Angeles,82645.0,25-07-2022,False
+88,Dallas,76283.0,2022-07-26,True
+33,Phoenix,,2022-07-27,True
+18,San Jose,,2022-07-28,True
+72,Philadelphia,,2022-07-29,True
+8,Dallas,69056.0,2022-07-30,True
+54,Chicago,,2022-07-31,True
+17,San Jose,66316.0,2022-08-01,True
+31,Los Angeles,87673.0,2022-08-02,True
+31,Houston,76206.0,2022-08-03,True
+35,Los Angeles,,2022-08-04,True
+26,Houston,,2022-08-05,True
+83,Dallas,,06-08-2022,False
+74,Dallas,40352.0,2022-08-07,True
+83,San Diego,,2022-08-08,True
+21,San Jose,77645.0,2022-08-09,True
+58,Phoenix,50683.0,2022-08-10,True
+77,San Diego,,2022-08-11,True
+16,Los Angeles,53010.0,2022-08-12,True
+86,Houston,56380.0,2022-08-13,True
+43,New York,66316.0,2022-08-14,True
+39,New York,59344.0,2022-08-15,True
+22,Houston,70854.0,2022-08-16,True
+12,Dallas,,2022-08-17,True
+70,Houston,89908.0,18-08-2022,False
+86,Los Angeles,69303.0,2022-08-19,True
+87,Phoenix,,2022-08-20,True
+91,San Jose,,2022-08-21,True
+18,San Antonio,63014.0,2022-08-22,True
+73,San Antonio,38552.0,2022-08-23,True
+18,San Antonio,60720.0,2022-08-24,True
+22,Los Angeles,42540.0,2022-08-25,True
+52,Los Angeles,,2022-08-26,True
+3,Dallas,49549.0,2022-08-27,True
+59,San Diego,,2022-08-28,True
+59,New York,59422.0,2022-08-29,True
+49,San Antonio,56598.0,2022-08-30,True
+42,San Antonio,98421.0,2022-08-31,True
+30,Houston,86757.0,2022-09-01,True
+90,Houston,84574.0,2022-09-02,True
+84,Dallas,76283.0,03-09-2022,False
+97,Chicago,32041.0,04-09-2022,False
+77,Dallas,60720.0,2022-09-05,True
+50,Los Angeles,,2022-09-06,True
+48,Houston,41802.0,07-09-2022,False
+39,Phoenix,43177.0,2022-09-08,True
+45,Phoenix,39303.0,2022-09-09,True
+82,Houston,,2022-09-10,True
+30,Houston,72844.0,11-09-2022,False
+69,Houston,84271.0,2022-09-12,True
+23,Phoenix,75265.0,2022-09-13,True
+79,San Diego,,2022-09-14,True
+37,San Jose,44420.0,2022-09-15,True
+50,Houston,77154.0,2022-09-16,True
+81,Chicago,84928.0,2022-09-17,True
+80,Los Angeles,58077.0,2022-09-18,True
+32,Chicago,58153.0,2022-09-19,True
+18,Houston,80658.0,20-09-2022,False
+65,San Jose,68277.0,2022-09-21,True
+16,Chicago,,2022-09-22,True
+67,San Antonio,94302.0,2022-09-23,True
+94,Philadelphia,49625.0,24-09-2022,False
+46,San Diego,46420.0,25-09-2022,False
+59,San Antonio,,2022-09-26,True
