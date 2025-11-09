@@ -1,0 +1,62 @@
+{
+    "assessor": "Diah Aufa",
+    "quality_result": {
+        "price_col": {
+            "percentage_completeness": 0.0,
+            "data_quality_completeness_result": "Good",
+            "is_negative_values": false
+        },
+        "date_col": {
+            "percentage_consistency": 1.0,
+            "data_quality_consistency_result": "Good"
+        },
+        "bedroom_col": {
+            "percentage_completeness": 0.0,
+            "data_quality_completeness_result": "Good"
+        },
+        "bathroom_col": {
+            "percentage_completeness": 0.0,
+            "data_quality_completeness_result": "Good"
+        },
+        "car_col": {
+            "percentage_completeness": 0.45655375552282773,
+            "data_quality_completeness_result": "Good"
+        },
+        "building_area_col": {
+            "percentage_completeness": 47.49631811487481,
+            "data_quality_completeness_result": "Bad"
+        },
+        "year_built_col": {
+            "percentage_completeness": 39.58026509572901,
+            "data_quality_completeness_result": "Bad"
+        },
+        "council_area_col": {
+            "percentage_completeness": 10.08100147275405,
+            "data_quality_completeness_result": "Bad"
+        },
+        "land_size_col": {
+            "is_negative_values": false
+        },
+        "latitude_col": {
+            "percentage_completeness": 0.0,
+            "data_quality_completeness_result": "Good"
+        },
+        "longitude_col": {
+            "percentage_completeness": 0.0,
+            "data_quality_completeness_result": "Good"
+        },
+        "region_name_col": {
+            "percentage_completeness": 0.0,
+            "data_quality_completeness_result": "Good"
+        },
+        "rooms_col": {
+            "is_negative_values": false
+        },
+        "distance_col": {
+            "is_negative_values": false
+        },
+        "post_code_col": {
+            "is_negative_values": false
+        }
+    }
+}
